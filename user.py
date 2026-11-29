@@ -27,6 +27,8 @@ class Admin(User):
              super().__init__(first_name, last_name, reg_no, gender, grade, fees_paid)
 
              self.privileges = ["can add post", "can delete", "can ban user", "can edit posts", "can suspend user"]
+        def admin_name(self):
+            print("The admin is called " + self.first_name + " " + self.last_name + ".")
 
         # def show_privileges(self):
         #      for i in range(len(self.privileges)):
@@ -38,6 +40,7 @@ class Privileges(Admin):
     
 
      def show_privileges(self):
+        
         for i in range(len(self.privileges)):
             print(f"Privilege {i+1}: {self.privileges[i].title()}")
 

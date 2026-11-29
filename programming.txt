@@ -1,0 +1,4 @@
+I love programming in python.
+I love programming in C too.
+I think go is cool.
+My friend who uses Go told me its very fast.

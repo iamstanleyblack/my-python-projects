@@ -40,15 +40,7 @@ my_new_car.increment_odometer_reading(100)
 
 # my_new_car.read_odometer()
 """
-class Battery():
-    """A simple attempt to model a battery for an electric car."""
-    def __init__(self, battery_size=85):
-        """Initializing the battery's attributes."""
-        self.battery_size = battery_size
 
-    def describe_battery(self):
-        """Print a statement describing the battery size."""
-        print("This car has a " + str(self.battery_size) + "-KWh battery.")
 class ElectricCar(Car):
     def __init__(self, make, model, year):
         """
@@ -65,9 +57,21 @@ class ElectricCar(Car):
         print("This car has a " + str(self.battery_size) + "-KWh battery.")
 """
 
-my_tesla = ElectricCar('tesla', 'model s', 2016)
+class Battery(ElectricCar):
+    """A simple attempt to model a battery for an electric car."""
+    def __init__(self, make, model, year):
+        """Initializing the battery's attributes."""
+        super.__init__(make, model, year)
+        self.battery_size = 85
+
+
+    def describe_battery(self):
+        """Print a statement describing the battery size."""
+        print("This car has a " + str(self.battery_size) + "-KWh battery.")
+        
+my_tesla = Battery('audi', 'model s', 2016)
 # print(my_tesla.get_descriptive_name())
-my_tesla.battery.describe_battery()
+my_tesla.describe_battery()
 
 
 

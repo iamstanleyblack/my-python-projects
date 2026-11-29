@@ -1,0 +1,8 @@
+I work with Python to make lists
+I used Python to make ask for input
+I leant how to use dictionary in Python
+I learnt how Python makes a class
+I used Python for a port scanner
+I made wordle using Python
+I used scrabble with Python
+I used Python to make random
