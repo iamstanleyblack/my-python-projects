@@ -1,0 +1,14 @@
+import unittest
+from city_country import country_and_city
+
+class CityTestCase(unittest.TestCase):
+    """Does the expected output like 'Nairobi, Kenya' work?"""
+    def test_city_country(self):
+        formatted_city_country = country_and_city('nairobi', 'kenya')
+        self.assertEqual(formatted_city_country, "Nairobi, Kenya")
+
+    def test_city_country_population(self):
+        formatted_city_country_population = country_and_city('nairobi', 'kenya', 7000)
+        self.assertEqual(formatted_city_country_population, "Nairobi, Kenya - Population 7000")
+
+unittest.main()
